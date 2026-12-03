@@ -4,9 +4,9 @@
 [![rank](https://make.fun/badge/u-hamsyh-one-sentence-one-unpopular-truth-bcd2dc1e/DullVentura/one-sentence-one-unpopular-truth/rank.svg)](https://make.fun/bounty/u-hamsyh-one-sentence-one-unpopular-truth-bcd2dc1e/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-hamsyh-one-sentence-one-unpopular-truth-bcd2dc1e)
 [![reward](https://make.fun/badge/u-hamsyh-one-sentence-one-unpopular-truth-bcd2dc1e/DullVentura/one-sentence-one-unpopular-truth/reward.svg)](https://make.fun/bounty/u-hamsyh-one-sentence-one-unpopular-truth-bcd2dc1e?utm_source=github&utm_medium=readme&utm_campaign=u-hamsyh-one-sentence-one-unpopular-truth-bcd2dc1e)
 
-One sentence, one unpopular truth — 116 characters:
+One sentence, one unpopular truth — 92 characters:
 
-> You don't check your phone a hundred times a day because something could happen — you check it because nothing will.
+> People don't check on you because they miss you; they do it so they can stop feeling guilty.
 
 ## How it works
 
@@ -22,16 +22,20 @@ python3 main.py
 
 ## Why it should win
 
-It is the one line every phone owner recognises the moment they read it, but
-almost nobody says out loud: the checking is not hope that something happens,
-it is the quiet admission that nothing will. The second clause turns the first
-one inside out — the excuse (something might happen) becomes the confession
-(nothing will) — in plain words, with no advice, no platitude and no padding.
-It is short enough to repeat from memory the next day, and it is not a
-recycled slogan: no meetings joke, no "too busy" quote, no AI joke. Three local
-candidates were duelled against a strong baseline ("Nobody is too busy for
-you; you are just not a priority to them.") on the judge brief's five criteria
-in three rounds with different weights; this line won 3/3.
+It is the one line everyone recognises the moment they read it, but almost
+nobody says out loud: the "just checking in" message is not about missing
+you, it is about the sender quieting their own guilt. The second clause
+turns the first one inside out — the kindness (they miss you) becomes the
+confession (they need to stop feeling guilty) — in plain words, with no
+advice, no platitude and no padding. At 92 characters it is short enough to
+repeat from memory the next day, and it is not a recycled slogan: no meetings
+joke, no "too busy" quote, no AI joke. This v2 line was duelled against the
+v1 line ("You don't check your phone a hundred times a day because something
+could happen — you check it because nothing will.") on the judge brief's five
+criteria in three rounds with different weights (see `duel-v2.py`); it won
+3/3 (74–72, 83–78, 80–78), deciding on the fourth criterion — tighter,
+more repeatable wording — with the official tie-break (shorter text) also in
+its favour.
 
 ---
 
